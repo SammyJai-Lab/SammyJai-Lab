@@ -1,19 +1,56 @@
----
+<p align="center">
+  <img src="https://img.shields.io/badge/SammyJai_Lab-6B4FBB?style=for-the-badge&logo=github&logoColor=white" alt="SammyJai Lab">
+</p>
 
-![Alt Text](023AXM3Ql4ljGw6-b1EZC4ogv7vPPwSsNQvdrtTa9IU.gif)
+<h1 align="center">SammyJai Lab</h1>
 
----
-
-<h3 align="left">GitHub Stats:</h3>
-<img align="center" width="48%" height="250px" src="http://github-readme-streak-stats.herokuapp.com?user=sammyjai-lab&theme=radical&date_format=M%20j%5B%2C%20Y%5D&border=DDDDDD" alt="sammyjai-lab" />
-
----
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <strong>Small, focused tools for AI-assisted work.</strong>
+</p>
 
 ---
 
-<h3 align="left">Also here is a cute gif:</h3>
+SammyJai Lab is an independent lab. We build open-source tools that make AI work easier to see, control, and repeat.
 
-![Kuromi](kuromi.gif)
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| **[cc-jobs](https://github.com/SammyJai-Lab/cc-jobs)** | Runs Claude Code jobs in isolated git worktrees. It watches each job in tmux. It sends a report when the job ends. | Bash, tmux, Docker |
+| **[kcard](https://github.com/SammyJai-Lab/kcard)** | Manages Kaneo cards from the terminal. It adds Claude Code hooks that keep the board in sync. | JavaScript, Node.js |
+| **[miniset-releases](https://github.com/SammyJai-Lab/miniset-releases)** | Holds the release files for the Miniset app. The app update button reads this repository. | Releases |
+| **[progress_bar_reels](https://github.com/SammyJai-Lab/progress_bar_reels)** | Makes animated 3D progress bars with sound and video export. | Next.js, TypeScript |
+
+## What we work on
+
+- **AI developer tools.** We build jobs, agents, and workflows that a person can inspect.
+- **Terminal workflows.** We build fast tools for tmux, shells, and the command line.
+- **Local-first automation.** Our tools run on your machine. Your data stays there.
+- **Music and creative tools.** We build small projects for guitar, live sets, and sound.
+
+## Stack
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white">
+  <img alt="tmux" src="https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=white">
+</p>
+
+## More projects
+
+- **[Ableton Setlist Manager](https://github.com/SammyJai-Lab/Ableton-Setlist-Manager-Public):** Manages Ableton Live setlists from a web app.
+- **[Crypto Historical Data Downloader](https://github.com/SammyJai-Lab/Crypto-Historical-Data-Downloader):** Downloads Bybit market data into CSV files.
+- **[MonkeyTypeBot](https://github.com/SammyJai-Lab/MonkeyTypeBot):** Automates typing tests with Selenium. Use it with care.
+
+---
+
+<p align="center">
+  <img src="kuromi.gif" alt="Kuromi" width="140">
+</p>
+
+<p align="center">
+  <em>Small tools, made with care.</em>
+</p>
