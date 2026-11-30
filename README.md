@@ -1,6 +1,6 @@
 <p align="center">
-  <a href="https://theuselessweb.com/">
-    <img src="https://img.shields.io/badge/SAMMYJAI_LAB-CERTIFIED_SILLY-ff69b4?style=for-the-badge&logo=github&logoColor=white" alt="SammyJai Lab">
+  <a href="https://github.com/SammyJai-Lab">
+    <img src="https://img.shields.io/badge/SAMMYJAI_LAB-6B4FBB?style=for-the-badge&logo=github&logoColor=white" alt="SammyJai Lab">
   </a>
 </p>
 
@@ -14,7 +14,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/build-passing_(emotionally)-brightgreen?style=flat-square" alt="build status">
   <img src="https://img.shields.io/badge/usefulness-0%25-red?style=flat-square" alt="usefulness">
-  <img src="https://img.shields.io/badge/chaos-100%25-purple?style=flat-square" alt="chaos">
   <img src="https://img.shields.io/badge/bugs-features-orange?style=flat-square" alt="bugs">
   <img src="https://img.shields.io/badge/works_on_my_machine-blue?style=flat-square" alt="works on my machine">
 </p>
@@ -70,7 +69,7 @@ $ ./life.sh
 ## Certified Badges
 
 <p>
-  <img src="https://img.shields.io/badge/certified_silly-ff69b4?style=for-the-badge" alt="certified silly">
+  <img src="https://img.shields.io/badge/open_source-6B4FBB?style=for-the-badge" alt="open source">
   <img src="https://img.shields.io/badge/organic-100%25-green?style=for-the-badge" alt="organic">
   <img src="https://img.shields.io/badge/gluten_free-blue?style=for-the-badge" alt="gluten free">
   <img src="https://img.shields.io/badge/bug_free-yellow?style=for-the-badge" alt="bug free">
