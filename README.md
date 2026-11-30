@@ -23,7 +23,7 @@
 
 ---
 
-## Meme Gallery
+## Gallery
 
 <table align="center">
   <tr>
@@ -44,66 +44,11 @@
 
 You wake up inside a README. The cursor blinks. Something is wrong.
 
-- [Open the meme drawer](#meme-gallery) -> you find chaos
-- [Check the chaos meter](#chaos-meter) -> you find numbers
+- [Open the gallery](#gallery) -> you find two images
 - [Press the big red button](https://theuselessweb.com/) -> you leave this page forever
 - [Read the actual projects](#real-projects-sorry) -> you are a responsible adult
 - [Scream into the void](https://www.google.com/search?q=why+is+my+code+not+working) -> the void answers
 - [Exit the README](#you-exit-the-readme) -> the README is sad
-
----
-
-## Meme Dispenser
-
-Click a drawer. No refunds.
-
-<details>
-<summary>🫠 Press for a terrible joke</summary>
-<br>
-Why do programmers prefer dark mode?<br>
-Because light attracts bugs. 🐛
-</details>
-
-<details>
-<summary>🧠 Press for a useless fact</summary>
-<br>
-A group of flamingos is called a "flamboyance."<br>
-This fact will not help you debug anything.
-</details>
-
-<details>
-<summary>🐸 Press for emotional support</summary>
-<br>
-You are doing fine. Probably.<br>
-The bug is not personal. It just lives here now.
-</details>
-
-<details>
-<summary>💀 Press for the meaning of life</summary>
-<br>
-42.<br>
-Now go outside.
-</details>
-
-<details>
-<summary>🚨 DO NOT PRESS</summary>
-<br>
-You pressed it.<br>
-<img src="kuromi.gif" alt="Kuromi" width="200"><br>
-She is disappointed in you.
-</details>
-
----
-
-## Chaos Meter
-
-```text
-CHAOS LEVEL  ██████████░░  83%
-USEFULNESS   █░░░░░░░░░░░   8%
-MEMES        ████████████ 100%
-CAFFEINE     ████████████ 100%
-SLEEP        ██░░░░░░░░░░  17%
-```
 
 ---
 
